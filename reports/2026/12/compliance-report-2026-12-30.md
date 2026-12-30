@@ -1,0 +1,557 @@
+# National Fuel Compliance Report
+
+Scope: ALL
+Generated: 2026-12-30T02:29:48.320Z
+Confirmed gouges: 15
+Unresolved spikes: 532
+Records in this page: 547
+
+## Alerts
+
+- `2026-12-30T02:15:21+00:00` — SPIKE — nsw station 20266, P98 (Premium 98): 213.7¢/L → 224.7¢/L
+- `2026-12-30T02:00:48+00:00` — SPIKE — nsw station 175, U91 (Unleaded 91): 193.9¢/L → 203.9¢/L
+- `2026-12-30T02:00:48+00:00` — SPIKE — nsw station 175, E10 (E10): 191.9¢/L → 201.9¢/L
+- `2026-12-30T02:00:48+00:00` — SPIKE — nsw station 175, P95 (Premium 95): 210.9¢/L → 220.9¢/L
+- `2026-12-30T02:00:48+00:00` — SPIKE — nsw station 175, P98 (Premium 98): 219.9¢/L → 229.9¢/L
+- `2026-12-30T01:56:02.833+00:00` — SPIKE — qld station 61401492, E10 (E10): 179.7¢/L → 189.9¢/L
+- `2026-12-30T01:55:33.52+00:00` — SPIKE — qld station 61402565, DSL (Diesel): 229.9¢/L → 242.9¢/L
+- `2026-12-30T01:55:08.333+00:00` — SPIKE — sa station 61501670, DSL (Diesel): 228.9¢/L → 239.9¢/L
+- `2026-12-30T01:40:07.88+00:00` — SPIKE — sa station 61577328, P98 (Premium 98): 206.5¢/L → 217.9¢/L
+- `2026-12-30T01:40:07.88+00:00` — SPIKE — sa station 61577328, E10 (E10): 179.5¢/L → 190.9¢/L
+- `2026-12-30T01:40:07.88+00:00` — SPIKE — sa station 61577328, P95 (Premium 95): 197.5¢/L → 208.9¢/L
+- `2026-12-30T01:40:07.88+00:00` — SPIKE — sa station 61577328, U91 (Unleaded 91): 183.5¢/L → 194.9¢/L
+- `2026-12-30T01:38:32+00:00` — SPIKE — nsw station 19637, P98 (Premium 98): 209.9¢/L → 219.9¢/L
+- `2026-12-30T01:30:13.947+00:00` — SPIKE — qld station 61470006, E10 (E10): 181.5¢/L → 191.9¢/L
+- `2026-12-30T01:30:13.947+00:00` — SPIKE — qld station 61470006, U91 (Unleaded 91): 185.5¢/L → 195.9¢/L
+- `2026-12-30T01:30:13.947+00:00` — SPIKE — qld station 61470006, P95 (Premium 95): 199.5¢/L → 209.9¢/L
+- `2026-12-30T01:14:43.54+00:00` — SPIKE — qld station 61401225, P98 (Premium 98): 208.9¢/L → 219.9¢/L
+- `2026-12-30T01:14:43.54+00:00` — SPIKE — qld station 61401225, U91 (Unleaded 91): 188.9¢/L → 199.9¢/L
+- `2026-12-30T01:14:43.54+00:00` — SPIKE — qld station 61401225, E10 (E10): 186.9¢/L → 197.9¢/L
+- `2026-12-30T00:48:30+00:00` — SPIKE — nsw station 20200, E10 (E10): 189.9¢/L → 201.9¢/L
+- `2026-12-30T00:48:30+00:00` — SPIKE — nsw station 20200, U91 (Unleaded 91): 191.9¢/L → 203.9¢/L
+- `2026-12-30T00:29:51.777+00:00` — SPIKE — qld station 61401684, E10 (E10): 187.9¢/L → 197.9¢/L
+- `2026-12-30T00:29:51.777+00:00` — SPIKE — qld station 61401684, P98 (Premium 98): 214.9¢/L → 224.9¢/L
+- `2026-12-30T00:29:51.777+00:00` — SPIKE — qld station 61401684, U91 (Unleaded 91): 189.9¢/L → 199.9¢/L
+- `2026-12-29T23:49:21+00:00` — SPIKE — nsw station 17345, U91 (Unleaded 91): 185.8¢/L → 195.8¢/L
+- `2026-12-29T23:46:14+00:00` — SPIKE — qld station 61402894, E10 (E10): 197.9¢/L → 207.9¢/L
+- `2026-12-29T23:46:14+00:00` — SPIKE — qld station 61402894, P98 (Premium 98): 224.9¢/L → 234.9¢/L
+- `2026-12-29T23:46:14+00:00` — SPIKE — qld station 61402894, P95 (Premium 95): 216.9¢/L → 226.9¢/L
+- `2026-12-29T23:46:14+00:00` — SPIKE — qld station 61402894, U91 (Unleaded 91): 199.9¢/L → 209.9¢/L
+- `2026-12-29T23:41:13+00:00` — SPIKE — nsw station 18533, E10 (E10): 189.9¢/L → 201.9¢/L
+- `2026-12-29T23:38:41+00:00` — SPIKE — nsw station 1041, P98 (Premium 98): 209.9¢/L → 219.9¢/L
+- `2026-12-29T23:38:41+00:00` — SPIKE — nsw station 1041, U91 (Unleaded 91): 189.9¢/L → 199.9¢/L
+- `2026-12-29T23:38:41+00:00` — SPIKE — nsw station 1041, E10 (E10): 187.9¢/L → 197.9¢/L
+- `2026-12-29T23:32:50.407+00:00` — SPIKE — qld station 61401450, P98 (Premium 98): 208.9¢/L → 218.9¢/L
+- `2026-12-29T23:32:50.407+00:00` — SPIKE — qld station 61401450, U91 (Unleaded 91): 183.9¢/L → 193.9¢/L
+- `2026-12-29T23:32:50.407+00:00` — SPIKE — qld station 61401450, E10 (E10): 181.9¢/L → 191.9¢/L
+- `2026-12-29T23:04:32+00:00` — SPIKE — nsw station 20878, U91 (Unleaded 91): 192.5¢/L → 203.9¢/L
+- `2026-12-29T23:04:32+00:00` — SPIKE — nsw station 20878, E10 (E10): 190.5¢/L → 201.9¢/L
+- `2026-12-29T23:02:29+00:00` — SPIKE — nsw station 18172, E10 (E10): 190.5¢/L → 201.9¢/L
+- `2026-12-29T23:02:29+00:00` — SPIKE — nsw station 18172, U91 (Unleaded 91): 192.5¢/L → 203.9¢/L
+- `2026-12-29T22:59:07+00:00` — SPIKE — nsw station 20565, P98 (Premium 98): 209.7¢/L → 223.9¢/L
+- `2026-12-29T22:59:07+00:00` — SPIKE — nsw station 20565, E10 (E10): 186.7¢/L → 201.9¢/L
+- `2026-12-29T22:59:07+00:00` — SPIKE — nsw station 20565, U91 (Unleaded 91): 188.7¢/L → 203.9¢/L
+- `2026-12-29T22:52:11+00:00` — SPIKE — nsw station 2694, U91 (Unleaded 91): 203.9¢/L → 213.9¢/L
+- `2026-12-29T22:45:19.107+00:00` — SPIKE — qld station 61451576, DSL (Diesel): 999¢/L → 238.5¢/L
+- `2026-12-29T22:45:19.107+00:00` — SPIKE — qld station 61451576, P95 (Premium 95): 999¢/L → 212.5¢/L
+- `2026-12-29T22:45:09+00:00` — SPIKE — nsw station 2153, E10 (E10): 192.9¢/L → 203.9¢/L
+- `2026-12-29T22:44:08+00:00` — SPIKE — nsw station 1413, P98 (Premium 98): 220.9¢/L → 230.9¢/L
+- `2026-12-29T22:44:08+00:00` — SPIKE — nsw station 1413, P95 (Premium 95): 212.9¢/L → 222.9¢/L
+- `2026-12-29T22:44:08+00:00` — SPIKE — nsw station 1413, E10 (E10): 195.9¢/L → 205.9¢/L
+- `2026-12-29T22:40:02.204+00:00` — SPIKE — tas station 20006, DSL (Diesel): 242.5¢/L → 253.5¢/L
+- `2026-12-29T22:04:02+00:00` — SPIKE — nsw station 18471, P98 (Premium 98): 217.9¢/L → 228.9¢/L
+- `2026-12-29T21:35:09.377+00:00` — GOUGE_CONFIRMED — qld station 61477732, P98 (Premium 98): 210.5¢/L → 222.9¢/L
+- `2026-12-29T21:35:09.377+00:00` — GOUGE_CONFIRMED — qld station 61477732, E10 (E10): 185.5¢/L → 197.9¢/L
+- `2026-12-29T21:35:09.377+00:00` — GOUGE_CONFIRMED — qld station 61477732, P95 (Premium 95): 201.5¢/L → 213.9¢/L
+- `2026-12-29T21:35:09.377+00:00` — GOUGE_CONFIRMED — qld station 61477732, U91 (Unleaded 91): 187.5¢/L → 199.9¢/L
+- `2026-12-29T21:34:45+00:00` — SPIKE — nsw station 18297, E10 (E10): 184.9¢/L → 194.9¢/L
+- `2026-12-29T21:34:45+00:00` — SPIKE — nsw station 18297, U91 (Unleaded 91): 186.9¢/L → 196.9¢/L
+- `2026-12-29T21:34:45+00:00` — SPIKE — nsw station 18297, P98 (Premium 98): 205.9¢/L → 216.9¢/L
+- `2026-12-29T21:23:13+00:00` — SPIKE — nsw station 20247, U91 (Unleaded 91): 199.8¢/L → 209.8¢/L
+- `2026-12-29T21:14:12+00:00` — SPIKE — nsw station 20650, U91 (Unleaded 91): 194.9¢/L → 205.9¢/L
+- `2026-12-29T21:14:12+00:00` — SPIKE — nsw station 20650, E10 (E10): 192.9¢/L → 203.9¢/L
+- `2026-12-29T21:05:11+00:00` — SPIKE — nsw station 20940, E10 (E10): 181.9¢/L → 195.9¢/L
+- `2026-12-29T20:20:02.342+00:00` — SPIKE — tas station 234, P98 (Premium 98): 230.9¢/L → 242.9¢/L
+- `2026-12-29T20:20:02.342+00:00` — SPIKE — tas station 152, P95 (Premium 95): 212.9¢/L → 226.9¢/L
+- `2026-12-29T20:20:02.342+00:00` — SPIKE — tas station 152, U91 (Unleaded 91): 204.9¢/L → 216.9¢/L
+- `2026-12-29T20:05:17+00:00` — SPIKE — nsw station 20093, E10 (E10): 177.9¢/L → 187.9¢/L
+- `2026-12-29T20:00:16.733+00:00` — SPIKE — qld station 61478049, E10 (E10): 172.9¢/L → 182.9¢/L
+- `2026-12-29T20:00:16.733+00:00` — SPIKE — qld station 61478049, PDSL (Premium Diesel): 218.8¢/L → 228.8¢/L
+- `2026-12-29T20:00:16.733+00:00` — SPIKE — qld station 61478049, U91 (Unleaded 91): 174.9¢/L → 184.9¢/L
+- `2026-12-29T20:00:16.733+00:00` — SPIKE — qld station 61478049, P98 (Premium 98): 194.9¢/L → 204.9¢/L
+- `2026-12-29T19:57:33.23+00:00` — SPIKE — qld station 61402247, P98 (Premium 98): 197.9¢/L → 207.9¢/L
+- `2026-12-29T19:57:33.23+00:00` — SPIKE — qld station 61402247, U91 (Unleaded 91): 173.2¢/L → 183.2¢/L
+- `2026-12-29T19:57:33.23+00:00` — SPIKE — qld station 61402247, E10 (E10): 169.2¢/L → 179.2¢/L
+- `2026-12-29T19:57:33.23+00:00` — SPIKE — qld station 61402247, PDSL (Premium Diesel): 209.9¢/L → 219.9¢/L
+- `2026-12-29T19:48:07+00:00` — SPIKE — nsw station 18454, U91 (Unleaded 91): 184.7¢/L → 195.7¢/L
+- `2026-12-29T19:44:38+00:00` — SPIKE — nsw station 18310, E10 (E10): 185.9¢/L → 195.9¢/L
+- `2026-12-29T19:44:38+00:00` — SPIKE — nsw station 18310, U91 (Unleaded 91): 187.9¢/L → 197.9¢/L
+- `2026-12-29T19:44:38+00:00` — SPIKE — nsw station 18310, P98 (Premium 98): 209.9¢/L → 219.9¢/L
+- `2026-12-29T19:38:30+00:00` — SPIKE — qld station 61477995, PDSL (Premium Diesel): 219.9¢/L → 229.9¢/L
+- `2026-12-29T19:38:30+00:00` — SPIKE — qld station 61477995, E10 (E10): 177.2¢/L → 187.2¢/L
+- `2026-12-29T19:38:30+00:00` — SPIKE — qld station 61477995, U91 (Unleaded 91): 180.2¢/L → 190.2¢/L
+- `2026-12-29T19:38:30+00:00` — SPIKE — qld station 61477995, P95 (Premium 95): 189.9¢/L → 199.9¢/L
+- `2026-12-29T19:38:30+00:00` — SPIKE — qld station 61477995, P98 (Premium 98): 199.9¢/L → 209.9¢/L
+- `2026-12-29T19:12:59.577+00:00` — SPIKE — qld station 61401492, PDSL (Premium Diesel): 219.9¢/L → 229.9¢/L
+- `2026-12-29T19:12:59.577+00:00` — SPIKE — qld station 61401492, E10 (E10): 169.7¢/L → 179.7¢/L
+- `2026-12-29T19:12:59.577+00:00` — SPIKE — qld station 61401492, U91 (Unleaded 91): 172.7¢/L → 182.7¢/L
+- `2026-12-29T19:12:59.577+00:00` — SPIKE — qld station 61401492, P98 (Premium 98): 199.9¢/L → 209.9¢/L
+- `2026-12-29T19:03:33+00:00` — SPIKE — nsw station 2393, DSL (Diesel): 224.5¢/L → 234.5¢/L
+- `2026-12-29T19:03:33+00:00` — SPIKE — nsw station 2393, U91 (Unleaded 91): 186.5¢/L → 196.5¢/L
+- `2026-12-29T19:03:33+00:00` — SPIKE — nsw station 2393, E10 (E10): 184.5¢/L → 194.5¢/L
+- `2026-12-29T19:02:37.473+00:00` — SPIKE — qld station 61401440, U91 (Unleaded 91): 173.2¢/L → 183.2¢/L
+- `2026-12-29T19:02:37.473+00:00` — SPIKE — qld station 61401440, E10 (E10): 169.2¢/L → 179.2¢/L
+- `2026-12-29T19:02:37.473+00:00` — SPIKE — qld station 61401440, PDSL (Premium Diesel): 212.2¢/L → 222.2¢/L
+- `2026-12-29T19:02:37.473+00:00` — SPIKE — qld station 61401440, P98 (Premium 98): 193.2¢/L → 203.2¢/L
+- `2026-12-29T19:02:13+00:00` — SPIKE — nsw station 20986, PDSL (Premium Diesel): 216.9¢/L → 226.9¢/L
+- `2026-12-29T19:02:13+00:00` — SPIKE — nsw station 20986, E10 (E10): 191.9¢/L → 201.9¢/L
+- `2026-12-29T18:58:12+00:00` — SPIKE — nsw station 20003, E10 (E10): 185.9¢/L → 195.9¢/L
+- `2026-12-29T18:58:12+00:00` — SPIKE — nsw station 20003, PDSL (Premium Diesel): 228.9¢/L → 238.9¢/L
+- `2026-12-29T18:56:27+00:00` — SPIKE — nsw station 18304, E10 (E10): 185.9¢/L → 195.9¢/L
+- `2026-12-29T18:56:27+00:00` — SPIKE — nsw station 18304, PDSL (Premium Diesel): 229.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-malaga-malaga, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-riverton-riverton, P95 (Premium 95): 208.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-east-perth-east-perth, P95 (Premium 95): 206.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-south-fremantle-south-fremantle, P95 (Premium 95): 206.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-2go-silver-sands-mandurah, P95 (Premium 95): 206.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-maida-vale-maida-vale, P95 (Premium 95): 206.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-wembley-wembley, P95 (Premium 95): 206.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station x-convenience-alkimos-alkimos, P98 (Premium 98): 211.5¢/L → 231.5¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-2go-bellevue-bellevue, P98 (Premium 98): 218.9¢/L → 244.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-dayton-dayton, P98 (Premium 98): 213.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-ellenbrook-ellenbrook, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-south-fremantle-south-fremantle, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-banksia-grove-banksia-grove, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-dianella-dianella, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-mandurah-forum-mandurah, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-alkimos-alkimos, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-currambine-marketplace-currambine, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-haynes-armadale, P98 (Premium 98): 215.5¢/L → 225.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-ellenbrook-ellenbrook, P98 (Premium 98): 216.9¢/L → 236.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-nookenburra-innaloo, P98 (Premium 98): 215.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-2go-woodvale-woodvale, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-merriwa-ridgewood, P98 (Premium 98): 217.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-currambine-currambine, P98 (Premium 98): 217.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-baldivis-southbound-travel-centre-baldivis, P98 (Premium 98): 217.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-east-perth-east-perth, P98 (Premium 98): 215.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-baldivis-northbound-travel-centre-baldivis, P98 (Premium 98): 217.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-huntingdale-huntingdale, P98 (Premium 98): 216.9¢/L → 236.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-westgate-fremantle, P98 (Premium 98): 216.9¢/L → 236.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-riverton-riverton, P98 (Premium 98): 218.9¢/L → 236.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-kewdale-kewdale, P98 (Premium 98): 220.9¢/L → 236.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-west-coast-scarborough, P98 (Premium 98): 216.9¢/L → 236.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-rosegarden-nedlands, P98 (Premium 98): 220.9¢/L → 236.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-south-perth-south-perth, P98 (Premium 98): 216.9¢/L → 236.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-muchea-muchea, P98 (Premium 98): 216.9¢/L → 236.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-singleton-singleton, P98 (Premium 98): 218.9¢/L → 236.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-canning-vale-canning-vale, P98 (Premium 98): 216.9¢/L → 236.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-beaumauris-ocean-reef, P98 (Premium 98): 216.9¢/L → 236.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-ascot-ascot, P98 (Premium 98): 221.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-butler-butler, P98 (Premium 98): 221.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-floreat-floreat, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-joondalup-joondalup, P98 (Premium 98): 221.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-lakelands-meadow-springs, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-forrestdale-forrestdale, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-gosnells-north-gosnells, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-thornlie-square-thornlie, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-kewdale-kewdale, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-clarkson-clarkson, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-bannister-road-canning-vale, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station petro-fuels-westminster-westminster, U91 (Unleaded 91): 183.8¢/L → 193.8¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-lynwood-lynwood, U91 (Unleaded 91): 191.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station lori's-fuel-supply-kelmscott, U91 (Unleaded 91): 187.7¢/L → 197.7¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-alkimos-alkimos, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-naval-base-naval-base, U91 (Unleaded 91): 189.9¢/L → 203.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station petro-fuels-karragullen-karragullen, U91 (Unleaded 91): 187.8¢/L → 197.8¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-bibra-lake-bibra-lake, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-yokine-yokine, U91 (Unleaded 91): 191.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-alexander-heights-alexander-heights, P98 (Premium 98): 215.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-pearsall-pearsall, P95 (Premium 95): 205.9¢/L → 229.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-carlisle-carlisle, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-beldon-beldon, P98 (Premium 98): 220.9¢/L → 246.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-morley-galleria-morley, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-mosman-park-mosman-park, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-bentley-bentley, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-brabham-brabham, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-success-success, P98 (Premium 98): 221.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-aveley-aveley, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-malaga-malaga, P98 (Premium 98): 213.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-morley-morley, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-carlisle-carlisle, P95 (Premium 95): 212.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-brabham-brabham, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-applecross-applecross, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-greenwood-greenwood, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-ballajura-ballajura, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-banksia-grove-banksia-grove, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station x-convenience-erskine-erskine, U91 (Unleaded 91): 189.5¢/L → 209.5¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-halls-head-halls-head, U91 (Unleaded 91): 191.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-dianella-dianella, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-byford-byford, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-mullaloo-mullaloo, U91 (Unleaded 91): 193.9¢/L → 219.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-baldivis-baldivis, U91 (Unleaded 91): 193.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-2go-bellevue-bellevue, U91 (Unleaded 91): 193.9¢/L → 219.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-caversham-caversham, P95 (Premium 95): 210.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-balga-balga, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-canning-vale-canning-vale, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-kardinya-kardinya, P98 (Premium 98): 218.9¢/L → 236.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-north-perth-north-perth, P98 (Premium 98): 214.9¢/L → 234.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-thomsons-lake-success, P98 (Premium 98): 217.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-2go-burrendah-willetton, U91 (Unleaded 91): 191.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-sorrento-sorrento, P95 (Premium 95): 206.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-beaumauris-ocean-reef, P95 (Premium 95): 206.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-bentley-bentley, P95 (Premium 95): 212.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station united-hepburn-heights-padbury, U91 (Unleaded 91): 195.9¢/L → 205.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-meadow-springs-meadow-springs, P98 (Premium 98): 213.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-myaree-myaree, P95 (Premium 95): 206.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-meadow-springs-meadow-springs, U91 (Unleaded 91): 191.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-madeley-madeley, P98 (Premium 98): 211.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-greenwood-greenwood, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-scarborough-scarborough, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-kalamunda-kalamunda, P98 (Premium 98): 211.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-falcon-(miami-beach)-falcon, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-jindalee-jindalee, U91 (Unleaded 91): 193.9¢/L → 219.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-welshpool-welshpool, P98 (Premium 98): 213.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-brabham-brabham, P95 (Premium 95): 210.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-kelmscott-central-kelmscott, P95 (Premium 95): 212.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station metro-jurien-bay-jurien-bay, P95 (Premium 95): 209.9¢/L → 219.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-banksia-grove-banksia-grove, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-murdoch-murdoch, P95 (Premium 95): 205.9¢/L → 229.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-thornlie-thornlie, U91 (Unleaded 91): 189.9¢/L → 199.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-yanchep-yanchep, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-balcatta-balcatta, P98 (Premium 98): 224.9¢/L → 238.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station united-hepburn-heights-padbury, P98 (Premium 98): 217.9¢/L → 227.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-beeliar-cockburn-central, P98 (Premium 98): 224.9¢/L → 238.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-rockingham-east-rockingham, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-malaga-malaga, P95 (Premium 95): 208.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-kingsley-kingsley, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-ellenbrook-ellenbrook, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-glendalough-glendalough, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-midvale-midvale, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-high-wycombe-high-wycombe, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-forrest-highway-south-west-pinjarra, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-mandurah-mandurah, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-greenwood-greenwood, P95 (Premium 95): 210.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-maddington-south-maddington, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station karnup-roadhouse-karnup, P98 (Premium 98): 217.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-bassendean-bassendean, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-yanchep-yanchep, P95 (Premium 95): 212.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-alexander-heights-alexander-heights, U91 (Unleaded 91): 193.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-bibra-lake-bibra-lake, P95 (Premium 95): 212.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-mindarie-mindarie, U91 (Unleaded 91): 191.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-scarborough-scarborough, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-bibra-lake-bibra-lake, P98 (Premium 98): 221.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-forrest-highway-north-west-pinjarra, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-forrestdale-forrestdale, U91 (Unleaded 91): 189.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-stratton-stratton, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-belmont-belmont, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-gosnells-gosnells, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-baldivis-baldivis, P95 (Premium 95): 207.9¢/L → 229.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-gwelup-gwelup, P95 (Premium 95): 205.9¢/L → 229.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-dayton-dayton, P95 (Premium 95): 212.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-dayton-dayton, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-osborne-park-osborne-park, P95 (Premium 95): 205.9¢/L → 229.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-wooroloo-wooroloo, U91 (Unleaded 91): 193.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-beldon-beldon, U91 (Unleaded 91): 193.9¢/L → 219.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-currambine-marketplace-currambine, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-kalamunda-kalamunda, U91 (Unleaded 91): 189.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station karnup-roadhouse-karnup, U91 (Unleaded 91): 192.9¢/L → 212.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-south-lake-south-lake, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-south-lake-south-lake, P95 (Premium 95): 210.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-warnbro-warnbro, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-southern-river-southern-river, P95 (Premium 95): 212.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-mount-lawley-mount-lawley, P98 (Premium 98): 213.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-southern-river-southern-river, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-yangebup-yangebup, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-ashby-ashby, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-greenfields-greenfields, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-nedlands-nedlands, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-dawesville-dawesville, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-lesmurdie-lesmurdie, P95 (Premium 95): 203.9¢/L → 229.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-banksia-grove-banksia-grove, P98 (Premium 98): 221.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-rockingham-central-rockingham, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-2go-cannington-cannington, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-greenfields-greenfields, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-yanchep-yanchep, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-kardinya-kardinya, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-yokine-yokine, P98 (Premium 98): 213.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-golden-bay-golden-bay, P98 (Premium 98): 215.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station petro-fuels-shoalwater-shoalwater, U91 (Unleaded 91): 187.8¢/L → 198.8¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station petro-fuels-seville-grove-seville-grove, U91 (Unleaded 91): 184.8¢/L → 196.8¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-como-como, P98 (Premium 98): 211.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-palm-springs-warnbro, P95 (Premium 95): 206.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-lynwood-lynwood, P98 (Premium 98): 213.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-phoenix-spearwood, P98 (Premium 98): 214.9¢/L → 234.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-myaree-myaree, P98 (Premium 98): 216.9¢/L → 236.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-maddington-west-maddington, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-clarkson-clarkson, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-kewdale-kewdale, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-murdoch-murdoch, P98 (Premium 98): 213.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-greenfields-south-greenfields, P98 (Premium 98): 221.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-forrestdale-forrestdale, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-parmelia-kwinana-town-centre, U91 (Unleaded 91): 189.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-kwinana-hub-kwinana-town-centre, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-myaree-myaree, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-morley-morley, P95 (Premium 95): 210.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-baldivis-baldivis, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-mandurah-mandurah, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-landsdale-landsdale, U91 (Unleaded 91): 189.9¢/L → 199.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-mirrabooka-mirrabooka, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-mindarie-mindarie, U91 (Unleaded 91): 193.9¢/L → 219.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-warnbro-warnbro, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-henley-brook-henley-brook, U91 (Unleaded 91): 193.9¢/L → 219.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-maddington-west-maddington, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-warnbro-warnbro, U91 (Unleaded 91): 191.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-greenwood-greenwood, U91 (Unleaded 91): 193.9¢/L → 219.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-east-fremantle-east-fremantle, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-leederville-leederville, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-malaga-malaga, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-kelmscott-kelmscott, P98 (Premium 98): 221.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-forrestdale-forrestdale, P98 (Premium 98): 211.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-glendalough-glendalough, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-cockburn-central-jandakot, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-joondalup-winton-road-joondalup, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-southern-river-southern-river, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-mirrabooka-mirrabooka, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-karrinyup-gwelup, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-falcon-(miami-beach)-falcon, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-wangara-wangara, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-bannister-road-canning-vale, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-stirling-balcatta, P98 (Premium 98): 215.9¢/L → 225.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-belmont-belmont, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-rivervale-rivervale, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-rockingham-rockingham, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-bentley-bentley, P98 (Premium 98): 221.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-lynwood-lynwood, P95 (Premium 95): 205.9¢/L → 229.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-aveley-aveley, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-rockingham-east-rockingham, P95 (Premium 95): 212.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-lesmurdie-lesmurdie, U91 (Unleaded 91): 189.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-armadale-armadale, U91 (Unleaded 91): 189.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-padbury-padbury, U91 (Unleaded 91): 191.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-joondalup-joondalup, U91 (Unleaded 91): 189.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-morley-galleria-morley, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-doubleview-doubleview, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-north-yunderup-furnissdale, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-south-lake-south-lake, P98 (Premium 98): 215.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-madeley-madeley, U91 (Unleaded 91): 189.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-joondalup-joondalup, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-parmelia-kwinana-town-centre, P98 (Premium 98): 211.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-carine-carine, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-gosnells-gosnells, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-kelmscott-kelmscott, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-north-wanneroo-nowergup, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-lakelands-meadow-springs, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-applecross-applecross, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-altone-road-beechboro, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-kewdale-kewdale, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-banksia-grove-banksia-grove, P95 (Premium 95): 212.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-mindarie-mindarie, P95 (Premium 95): 210.9¢/L → 236.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-greenwood-greenwood, P95 (Premium 95): 210.9¢/L → 236.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-stirling-balcatta, P95 (Premium 95): 206.9¢/L → 216.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-rockingham-central-rockingham, P95 (Premium 95): 212.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-brabham-brabham, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-whitfords-hillarys, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-yanchep-yanchep, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-stratton-stratton, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-butler-butler, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-malaga-drive-malaga, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-greenfields-greenfields, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-gosnells-north-gosnells, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-erskine-erskine, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-midvale-midvale, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-butler-butler, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-secret-harbour-secret-harbour, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-south-lake-south-lake, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-thornlie-canning-vale, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-highgate-perth, U91 (Unleaded 91): 194.9¢/L → 219.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-sorrento-sorrento, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-beaumauris-ocean-reef, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-joondalup-joondalup, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-upper-swan-upper-swan, P95 (Premium 95): 205.9¢/L → 217.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-greenfields-south-greenfields, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-southern-river-southern-river, P98 (Premium 98): 221.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-midland-midland, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-osborne-park-osborne-park, P95 (Premium 95): 210.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-dianella-dianella, P95 (Premium 95): 210.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-caversham-caversham, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-southern-river-southern-river, P95 (Premium 95): 210.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-floreat-floreat, P95 (Premium 95): 210.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-naval-base-naval-base, P95 (Premium 95): 203.9¢/L → 217.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-2go-morrison-road-midvale, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-karrinyup-gwelup, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-mullaloo-mullaloo, P95 (Premium 95): 210.9¢/L → 236.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-byford-byford, P98 (Premium 98): 211.9¢/L → 231.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-joondalup-winton-road-joondalup, P95 (Premium 95): 210.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-merriwa-merriwa, P98 (Premium 98): 213.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station petro-fuels-karragullen-karragullen, P98 (Premium 98): 209.8¢/L → 219.8¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-bassendean-bassendean, P95 (Premium 95): 212.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-secret-harbour-secret-harbour, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-willetton-willetton, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-malaga-drive-malaga, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-clarkson-clarkson, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-forrestdale-forrestdale, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-balcatta-balcatta, U91 (Unleaded 91): 199.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-balcatta-balcatta, P95 (Premium 95): 215.9¢/L → 229.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-clarkson-clarkson, P98 (Premium 98): 221.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-northlands-balcatta, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-erskine-erskine, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-east-perth-perth, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-doubleview-doubleview, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-rivervale-rivervale, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-mullaloo-mullaloo, P98 (Premium 98): 220.9¢/L → 246.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-naval-base-naval-base, P98 (Premium 98): 211.9¢/L → 225.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-mandurah-mandurah, P95 (Premium 95): 212.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station x-convenience-alkimos-alkimos, U91 (Unleaded 91): 189.5¢/L → 209.5¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-ascot-(wa)-ascot, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-malaga-malaga, U91 (Unleaded 91): 191.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-kardinya-kardinya, U91 (Unleaded 91): 191.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-mandurah-mandurah, U91 (Unleaded 91): 191.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-doubleview-doubleview, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station solo-morley-morley, P95 (Premium 95): 192.5¢/L → 204.5¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-secret-harbour-secret-harbour, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-thornlie-square-thornlie, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-north-yunderup-furnissdale, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-bentley-bentley, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-wangara-wangara, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-subiaco-subiaco, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-carlisle-carlisle, P98 (Premium 98): 221.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-armadale-armadale, P98 (Premium 98): 211.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-bentley-bentley, U91 (Unleaded 91): 193.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-gosnells-gosnells, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-forrest-highway-south-west-pinjarra, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-midvale-midvale, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-byford-byford, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station solo-hamilton-hill-hamilton-hill, P95 (Premium 95): 192.5¢/L → 204.5¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-rivervale-rivervale, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-stirling-balcatta, U91 (Unleaded 91): 189.9¢/L → 199.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-baldivis-baldivis, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-north-yunderup-furnissdale, P98 (Premium 98): 221.9¢/L → 239.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-stratton-stratton, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-butler-butler, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-yanchep-yanchep, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-mosman-park-mosman-park, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-wattle-grove-wattle-grove, P98 (Premium 98): 221.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-carlisle-carlisle, U91 (Unleaded 91): 191.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-kenwick-wattle-grove, U91 (Unleaded 91): 191.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-piara-waters-piara-waters, U91 (Unleaded 91): 191.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-2go-noranda-noranda, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-naval-base-naval-base, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-maida-vale-maida-vale, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-beeliar-cockburn-central, P95 (Premium 95): 215.9¢/L → 229.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-wembley-wembley, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-palm-springs-warnbro, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-palm-springs-warnbro, P98 (Premium 98): 214.9¢/L → 234.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-wattle-grove-wattle-grove, U91 (Unleaded 91): 189.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station united-bibra-lake-bibra-lake, U91 (Unleaded 91): 195.9¢/L → 205.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station united-bibra-lake-bibra-lake, P98 (Premium 98): 217.9¢/L → 227.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-ridgewood-ridgewood, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-yanchep-yanchep, P98 (Premium 98): 221.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-dayton-dayton, U91 (Unleaded 91): 191.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-murdoch-murdoch, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-bentley-bentley, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-rockingham-rockingham, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-leederville-leederville, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-sorrento-sorrento, P98 (Premium 98): 216.9¢/L → 236.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-nookenburra-innaloo, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-huntingdale-huntingdale, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-rockingham-park-rockingham, U91 (Unleaded 91): 191.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-westgate-fremantle, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-north-wanneroo-nowergup, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-riverton-riverton, U91 (Unleaded 91): 191.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-kewdale-kewdale, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-west-coast-scarborough, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-malaga-drive-malaga, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-singleton-singleton, U91 (Unleaded 91): 191.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station x-convenience-erskine-erskine, P95 (Premium 95): 203.5¢/L → 223.5¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-rosegarden-nedlands, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-2go-woodvale-woodvale, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-rockingham-park-rockingham, P98 (Premium 98): 216.9¢/L → 234.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-currambine-currambine, U91 (Unleaded 91): 191.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-osborne-park-osborne-park, P98 (Premium 98): 213.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-gwelup-gwelup, P98 (Premium 98): 213.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-middle-swan-middle-swan, P95 (Premium 95): 212.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-kelmscott-central-kelmscott, P98 (Premium 98): 221.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-joondalup-joondalup, P98 (Premium 98): 211.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-lesmurdie-lesmurdie, P98 (Premium 98): 211.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station petro-fuels-baldivis-baldivis, U91 (Unleaded 91): 184.8¢/L → 194.8¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-whitfords-hillarys, P95 (Premium 95): 210.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-maddington-west-maddington, P95 (Premium 95): 210.9¢/L → 226.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-forrestdale-forrestdale, U91 (Unleaded 91): 195.9¢/L → 213.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-midvale-midvale, P98 (Premium 98): 213.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-baldivis-southbound-travel-centre-baldivis, U91 (Unleaded 91): 191.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-connect-east-perth-east-perth, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-muchea-muchea, U91 (Unleaded 91): 189.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-baldivis-northbound-travel-centre-baldivis, U91 (Unleaded 91): 191.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-munster-munster, P98 (Premium 98): 211.9¢/L → 231.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-meadow-springs-meadow-springs, P95 (Premium 95): 205.9¢/L → 229.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-malaga-malaga, U91 (Unleaded 91): 191.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-brabham-brabham, P98 (Premium 98): 219.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-kiara-kiara, U91 (Unleaded 91): 189.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-success-success, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-mindarie-mindarie, P98 (Premium 98): 220.9¢/L → 246.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-southern-river-southern-river, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-south-fremantle-south-fremantle, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-landsdale-landsdale, P95 (Premium 95): 206.9¢/L → 216.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station eg-ampol-whitfords-hillarys, U91 (Unleaded 91): 193.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-mandurah-mandurah, P95 (Premium 95): 205.9¢/L → 229.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-barragup-barragup, P98 (Premium 98): 213.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-bayswater-bayswater, P98 (Premium 98): 213.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-wooroloo-wooroloo, P98 (Premium 98): 215.9¢/L → 237.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-mandurah-mandurah, P98 (Premium 98): 221.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-halls-head-halls-head, P98 (Premium 98): 217.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-ellenbrook-central-ellenbrook, P98 (Premium 98): 221.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-rockingham-central-rockingham, P98 (Premium 98): 221.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-malvern-springs-ellenbrook, U91 (Unleaded 91): 195.9¢/L → 209.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-henley-brook-henley-brook, P98 (Premium 98): 220.9¢/L → 246.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station bp-greenwood-greenwood, P98 (Premium 98): 220.9¢/L → 246.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-forrest-highway-north-west-pinjarra, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station ampol-foodary-cockburn-central-jandakot, P95 (Premium 95): 212.9¢/L → 230.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-wangara-wangara, U91 (Unleaded 91): 191.9¢/L → 215.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station 7-eleven-gosnells-gosnells, P98 (Premium 98): 221.9¢/L → 235.9¢/L
+- `2026-12-29T18:00:03.215+00:00` — SPIKE — wa station caltex-hamilton-hill-north-hamilton-hill, P95 (Premium 95): 203.9¢/L → 223.9¢/L
+- `2026-12-29T17:10:31+00:00` — SPIKE — act station 20090, E10 (E10): 187.9¢/L → 197.9¢/L
+- `2026-12-29T17:10:31+00:00` — SPIKE — act station 20090, P98 (Premium 98): 215.9¢/L → 225.9¢/L
+- `2026-12-29T17:10:31+00:00` — SPIKE — act station 20090, PDSL (Premium Diesel): 247.9¢/L → 257.9¢/L
+- `2026-12-29T17:10:31+00:00` — SPIKE — act station 20090, U91 (Unleaded 91): 189.9¢/L → 199.9¢/L
+- `2026-12-29T16:05:56+00:00` — SPIKE — nsw station 20556, DSL (Diesel): 229.9¢/L → 239.9¢/L
+- `2026-12-29T12:41:01+00:00` — SPIKE — qld station 61401502, DSL (Diesel): 219.9¢/L → 229.9¢/L
+- `2026-12-29T12:00:25.517+00:00` — SPIKE — qld station 61478307, U91 (Unleaded 91): 181.9¢/L → 191.9¢/L
+- `2026-12-29T12:00:25.517+00:00` — SPIKE — qld station 61478307, P98 (Premium 98): 199.9¢/L → 209.9¢/L
+- `2026-12-29T12:00:25.517+00:00` — SPIKE — qld station 61478307, P95 (Premium 95): 189.9¢/L → 199.9¢/L
+- `2026-12-29T12:00:25.517+00:00` — SPIKE — qld station 61478307, E10 (E10): 177.9¢/L → 187.9¢/L
+- `2026-12-29T12:00:25.517+00:00` — SPIKE — qld station 61478307, PDSL (Premium Diesel): 219.9¢/L → 229.9¢/L
+- `2026-12-29T12:00:07.157+00:00` — SPIKE — sa station 61501026, P95 (Premium 95): 189.9¢/L → 199.9¢/L
+- `2026-12-29T12:00:07.157+00:00` — SPIKE — sa station 61501026, U91 (Unleaded 91): 176.9¢/L → 186.9¢/L
+- `2026-12-29T12:00:07.157+00:00` — SPIKE — sa station 61501026, PDSL (Premium Diesel): 209.9¢/L → 219.9¢/L
+- `2026-12-29T12:00:07.157+00:00` — SPIKE — sa station 61501026, P98 (Premium 98): 198.9¢/L → 208.9¢/L
+- `2026-12-29T11:25:53.607+00:00` — SPIKE — sa station 61570114, P98 (Premium 98): 210.9¢/L → 220.9¢/L
+- `2026-12-29T11:25:53.607+00:00` — SPIKE — sa station 61570114, U91 (Unleaded 91): 186.9¢/L → 196.9¢/L
+- `2026-12-29T11:02:00+00:00` — SPIKE — nsw station 18626, PDSL (Premium Diesel): 229.9¢/L → 239.9¢/L
+- `2026-12-29T11:02:00+00:00` — SPIKE — nsw station 18626, E10 (E10): 185.9¢/L → 195.9¢/L
+- `2026-12-29T10:47:54+00:00` — SPIKE — nsw station 18536, E10 (E10): 185.9¢/L → 195.9¢/L
+- `2026-12-29T10:47:54+00:00` — SPIKE — nsw station 18536, PDSL (Premium Diesel): 229.9¢/L → 239.9¢/L
+- `2026-12-29T10:42:09.167+00:00` — GOUGE_CONFIRMED — sa station 61501932, U91 (Unleaded 91): 188.9¢/L → 198.9¢/L
+- `2026-12-29T09:59:56+00:00` — GOUGE_CONFIRMED — nsw station 18701, P98 (Premium 98): 221.5¢/L → 231.5¢/L
+- `2026-12-29T09:47:01+00:00` — SPIKE — nsw station 1798, DSL (Diesel): 228.9¢/L → 238.9¢/L
+- `2026-12-29T06:27:07.797+00:00` — SPIKE — sa station 61501394, U91 (Unleaded 91): 190.9¢/L → 202.9¢/L
+- `2026-12-29T06:27:07.797+00:00` — SPIKE — sa station 61501394, P95 (Premium 95): 207.9¢/L → 219.9¢/L
+- `2026-12-29T06:27:07.797+00:00` — SPIKE — sa station 61501394, P98 (Premium 98): 213.9¢/L → 225.9¢/L
+- `2026-12-29T06:22:10.947+00:00` — SPIKE — sa station 61501336, P98 (Premium 98): 215.9¢/L → 225.9¢/L
+- `2026-12-29T06:22:10.947+00:00` — SPIKE — sa station 61501336, P95 (Premium 95): 209.9¢/L → 219.9¢/L
+- `2026-12-29T06:22:10.947+00:00` — SPIKE — sa station 61501336, U91 (Unleaded 91): 192.9¢/L → 202.9¢/L
+- `2026-12-29T04:35:06.9+00:00` — GOUGE_CONFIRMED — qld station 61401863, P98 (Premium 98): 218.9¢/L → 271.9¢/L
+- `2026-12-29T04:35:06.9+00:00` — GOUGE_CONFIRMED — qld station 61401863, E10 (E10): 193.9¢/L → 237.9¢/L
+- `2026-12-29T04:35:06.9+00:00` — GOUGE_CONFIRMED — qld station 61401863, U91 (Unleaded 91): 192.9¢/L → 243.9¢/L
+- `2026-12-29T04:35:06.9+00:00` — GOUGE_CONFIRMED — qld station 61401863, P95 (Premium 95): 209.9¢/L → 259.9¢/L
+- `2026-12-29T04:19:02+00:00` — SPIKE — nsw station 1592, U91 (Unleaded 91): 199.9¢/L → 209.9¢/L
+- `2026-12-29T04:04:52+00:00` — SPIKE — nsw station 20986, U91 (Unleaded 91): 193.9¢/L → 203.9¢/L
+- `2026-12-29T04:04:52+00:00` — GOUGE_CONFIRMED — nsw station 20986, E10 (E10): 191.9¢/L → 201.9¢/L
+- `2026-12-29T03:33:18+00:00` — SPIKE — nsw station 19648, U91 (Unleaded 91): 199.9¢/L → 209.9¢/L
+- `2026-12-29T03:31:27+00:00` — SPIKE — nsw station 1814, P98 (Premium 98): 212.7¢/L → 222.7¢/L
+- `2026-12-29T03:22:22.403+00:00` — SPIKE — qld station 61470699, P98 (Premium 98): 207.5¢/L → 226.9¢/L
+- `2026-12-29T03:18:06.68+00:00` — SPIKE — sa station 61501964, U91 (Unleaded 91): 216.9¢/L → 226.9¢/L
+- `2026-12-29T03:17:18.96+00:00` — SPIKE — sa station 61501964, DSL (Diesel): 239.9¢/L → 249.9¢/L
+- `2026-12-29T03:16:40+00:00` — GOUGE_CONFIRMED — nsw station 20218, P98 (Premium 98): 212.9¢/L → 223.9¢/L
+- `2026-12-29T03:16:40+00:00` — GOUGE_CONFIRMED — nsw station 20218, U91 (Unleaded 91): 191.9¢/L → 203.9¢/L
+- `2026-12-29T03:16:40+00:00` — GOUGE_CONFIRMED — nsw station 20218, P95 (Premium 95): 202.9¢/L → 213.9¢/L
+- `2026-12-29T03:16:40+00:00` — GOUGE_CONFIRMED — nsw station 20218, E10 (E10): 190.9¢/L → 201.9¢/L
+- `2026-12-29T02:44:16+00:00` — SPIKE — nsw station 2376, P98 (Premium 98): 223.9¢/L → 235.9¢/L
